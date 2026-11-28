@@ -17,6 +17,8 @@ https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 https://movil.ejeserver.com/live/visiondorada.m3u8
 #EXTINF:-1 tvg-id="BUMTelevision.co" group-title="General",BUM Television
 https://video.ejeserver.com/live/visiondorada.m3u8
+#EXTINF:-1 tvg-id="Cablenoticias.co" group-title="News",Cablenoticias
+http://181.78.211.244:8005/play/a09u/index.m3u8
 #EXTINF:-1 tvg-id="CaliTV.co" group-title="General",CaliTV
 https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
 #EXTINF:-1 tvg-id="Canal1.co" group-title="General",Canal 1
@@ -39,6 +41,8 @@ https://video2.lhdserver.es/canal9cosespu/live.m3u8
 http://181.78.8.199:8000/play/a0e4/index.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co" group-title="General",Canal Capital
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
+#EXTINF:-1 tvg-id="CanalCHD.co" group-title="General",Canal CHD
+https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co" group-title="Movies",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="CanalCongreso.co" group-title="Legislative",Canal Congreso
@@ -106,8 +110,6 @@ http://190.123.76.22:8002/play/a06j/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co" group-title="General",Caracol Internacional
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co" group-title="General",Caracol Internacional
-http://200.115.120.1:8000/play/ca067/index.m3u8
-#EXTINF:-1 tvg-id="CaracolInternacional.co" group-title="General",Caracol Internacional
 http://138.59.177.78:9999/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
 http://38.211.118.56:50002/play/a0gq/index.m3u8
@@ -121,8 +123,6 @@ http://45.188.229.33:8000/play/a1iq/index.m3u8
 http://45.226.205.96:48000/play/a0ad/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
 http://138.121.15.230:9002/CARACOL/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
-http://167.249.23.102:8000/play/a0i1/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
 http://167.250.223.26:9998/play/a05e/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
@@ -163,8 +163,6 @@ http://190.121.140.222:8081/CARACOL/index.m3u8
 http://200.59.191.177:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
 http://200.115.96.61:9090/play/a0jk/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
-http://200.115.120.1:8000/play/ca070/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" group-title="General",Caracol TV
 http://200.122.232.149:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-id="CitytvBogota.co" group-title="General",Citytv Bogota
@@ -289,8 +287,6 @@ https://eu1.servers10.com:8081/8090/index.m3u8
 http://38.134.250.110:8000/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co" group-title="Music",Rumba TV
 http://190.124.20.69/RumbaTV/index.m3u8
-#EXTINF:-1 tvg-id="SalsaGordaTelevision.co" group-title="Music",Salsa Gorda Television
-https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
 #EXTINF:-1 tvg-id="SantelTV.co" group-title="Religious",Santel TV
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
 #EXTINF:-1 tvg-id="SenalColombia.co" group-title="General",Senal Colombia
@@ -313,8 +309,6 @@ http://181.78.82.130:8000/play/a0rs/index.m3u8
 http://181.78.211.244:8005/play/a07y/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" group-title="General",Teleantioquia
 http://190.60.46.228:8888/play/a02r/index.m3u8
-#EXTINF:-1 tvg-id="Teleantioquia.co" group-title="General",Teleantioquia
-http://200.115.120.1:8000/play/ca246/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" group-title="General",Teleantioquia
 http://38.134.250.110:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co" group-title="General",Telecafe
@@ -357,8 +351,6 @@ https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 http://190.60.46.228:8888/play/a030/index.m3u8
 #EXTINF:-1 tvg-id="TuUniversoTV.co" group-title="Religious",Tu Universo TV
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
-#EXTINF:-1 tvg-id="TV3LaPlata.co" group-title="General",TV3 La Plata
-https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co" group-title="Outdoor",TVAgro
 http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="TVGolfoUraba.co" group-title="Entertainment",TV Golfo Uraba
