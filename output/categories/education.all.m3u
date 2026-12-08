@@ -9,6 +9,8 @@ http://170.83.49.66:8083/AGROCANALHD/index.m3u8
 http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br" group-title="Education, Outdoor",AgroCanal
 https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8
+#EXTINF:-1 tvg-id="AgroTV.tr" group-title="Outdoor, Education",Agro TV
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-id="AlAlamiya2.sd" group-title="Education",Al Alamiya 2
 http://82.212.74.98:8000/live/7815.m3u8
 #EXTINF:-1 tvg-id="AlHiwarTV.uk" group-title="Education",Al Hiwar TV
@@ -71,10 +73,10 @@ http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV2.cn" group-title="Education",CETV-2
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+#EXTINF:-1 tvg-id="CETV3.cn" group-title="Education, Documentary",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CharanaTV.lk" group-title="Education, Entertainment",Charana TV
 https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
-#EXTINF:-1 tvg-id="ChemodanTV.ua" group-title="Education, Documentary",Chemodan TV
-http://stream.mcquack.net/399/index.m3u8
 #EXTINF:-1 tvg-id="ChuzhouScienceEducationChannel.cn" group-title="Science, Education",Chuzhou Science & Education Channel
 http://live.cztv.cc:85/live/sjpd.m3u8
 #EXTINF:-1 tvg-id="CiftciTV.tr" group-title="Education, Culture",Ciftci TV
@@ -101,8 +103,6 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch2/video.m3u8
 https://hls.dabangasudan.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DaVinci.ru" group-title="Education",Da Vinci
 https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DaVinci.ru" group-title="Education",Da Vinci
-http://stream.mcquack.net/238/index.m3u8
 #EXTINF:-1 tvg-id="DaVinci.ru" group-title="Education",Da Vinci
 https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="DaVinciAsia.de" group-title="Education",Da Vinci Asia
@@ -162,8 +162,6 @@ https://cdn-live.dltv.ac.th/dltv15.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru" group-title="Education, Lifestyle",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru" group-title="Education, Lifestyle",Doctor
-http://stream.mcquack.net/80/index.m3u8
-#EXTINF:-1 tvg-id="Doctor.ru" group-title="Education, Lifestyle",Doctor
 https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru" group-title="Education, Lifestyle",Doctor
 http://31.148.48.15/Doktor/index.m3u8
@@ -201,8 +199,6 @@ https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ETV.th" group-title="Education",ETV
 http://150.95.66.20:1935/live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="Fauna.ua" group-title="Education",Fauna
-http://stream.mcquack.net/401/index.m3u8
 #EXTINF:-1 tvg-id="Futura.br" group-title="Education",Futura
 http://170.83.49.66:8083/FUTURAHD/index.m3u8
 #EXTINF:-1 tvg-id="GillettePublicAccessTelevisionChannel189.us" group-title="Education",Gillette Public Access Television Channel 189
@@ -221,6 +217,8 @@ https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=9
 #EXTINF:-1 tvg-id="HTV4.vn" group-title="Education",HTV4
 https://dethich.pw/htv4/index.m3u8
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" group-title="Relax, Lifestyle, Education, Music",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx" group-title="Education",ILCE Canal 15 Summa Saberes
 https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
 #EXTINF:-1 tvg-id="IntiTV.ec" group-title="Education",Inti TV
@@ -238,7 +236,7 @@ http://183.207.248.71/gitv/live1/G_JSJY/G_JSJY
 #EXTINF:-1 tvg-id="JilinRuralChannel.cn" group-title="Lifestyle, Science, Education",Jilin Rural Channel
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
 #EXTINF:-1 tvg-id="KanEducational.il" group-title="Education",Kan Educational
-http://stream.mcquack.net/378/index.m3u8
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KBEV.us" group-title="Education",KBEV
 https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="KCAT.us" group-title="Education",KCAT
@@ -249,8 +247,6 @@ https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:-1 tvg-id="KOCTChannel19.us" group-title="Education",KOCT Channel 19
 https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8
-#EXTINF:-1 tvg-id="Ktoestkto.ru" group-title="Education",Kto est kto
-http://s7.merlive.am/ktoestkto/index.m3u8
 #EXTINF:-1 tvg-id="Ktoestkto.ru" group-title="Education",Kto est kto
 http://31.148.48.15/Kto_est_kto/index.m3u8
 #EXTINF:-1 tvg-id="Kunskapskanalen.se" group-title="Education",Kunskapskanalen
