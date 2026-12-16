@@ -3578,7 +3578,7 @@
   "urls": [
    "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "13eme Rue",
@@ -4546,7 +4546,7 @@
   "urls": [
    "https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "360TuneBox",
@@ -5570,7 +5570,7 @@
    "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
    "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "ABHP TV",
@@ -5839,7 +5839,7 @@
   "urls": [
    "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "ABTV Bariloche",
@@ -5949,7 +5949,7 @@
   "urls": [
    "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Access 19",
@@ -5962,7 +5962,7 @@
   "urls": [
    "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Access Humboldt",
@@ -6014,7 +6014,7 @@
   "urls": [
    "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "AccessVision Channel 16",
@@ -6334,7 +6334,7 @@
   "urls": [
    "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Addis TV",
@@ -9223,7 +9223,7 @@
   "urls": [
    "https://edge.fastpublish.me/live/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Al Masar TV",
@@ -9262,7 +9262,7 @@
   "urls": [
    "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Al Masirah Mubacher",
@@ -9275,7 +9275,7 @@
   "urls": [
    "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Al Masriyah",
@@ -10114,7 +10114,7 @@
    "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
    "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Amazon Sat",
@@ -10283,7 +10283,7 @@
   "urls": [
    "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "America Internacional",
@@ -10382,6 +10382,19 @@
   "online": true
  },
  {
+  "name": "America Sports",
+  "logo": "",
+  "country": "AR",
+  "country_name": "Argentina",
+  "category": "Sports",
+  "group": "Sports",
+  "guide": "mi.tv",
+  "urls": [
+   "http://200.50.155.180:8010/play/a0h0d/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "America's Test Kitchen",
   "logo": "",
   "country": "US",
@@ -10435,7 +10448,8 @@
   "urls": [
    "http://190.93.224.42/AMERICA-TV/index.m3u8",
    "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8",
-   "http://38.250.174.39:8199/play/a017/index.m3u8"
+   "http://38.250.174.39:8199/play/a017/index.m3u8",
+   "http://200.50.155.180:8010/play/PERU01/index.m3u8"
   ],
   "online": true
  },
@@ -10704,7 +10718,7 @@
   "urls": [
    "https://account19.livebox.co.in/Anandabarta2hls/live.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Ananda TV",
@@ -11071,6 +11085,19 @@
  {
   "name": "Animal Planet",
   "logo": "",
+  "country": "BR",
+  "country_name": "Brazil",
+  "category": "Documentary",
+  "group": "Documentary",
+  "guide": "mi.tv",
+  "urls": [
+   "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "Animal Planet",
+  "logo": "",
   "country": "CZ",
   "country_name": "Czech Republic",
   "category": "",
@@ -11108,6 +11135,19 @@
   "online": true
  },
  {
+  "name": "Animal Planet Europe",
+  "logo": "",
+  "country": "UK",
+  "country_name": "United Kingdom",
+  "category": "Documentary",
+  "group": "Documentary",
+  "guide": "tv.lv",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "Animal Planet Latin America",
   "logo": "",
   "country": "US",
@@ -11117,7 +11157,8 @@
   "guide": "siba.com.co",
   "urls": [
    "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8",
-   "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
+   "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+   "http://200.50.155.180:8010/play/animal/index.m3u8"
   ],
   "online": true
  },
@@ -11306,7 +11347,7 @@
    "https://freem3u.xyz/api/live/play.m3u8?vid=20",
    "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "A Nove TV",
@@ -12225,9 +12266,10 @@
   "group": "Legislative",
   "guide": "reportv.com.ar",
   "urls": [
-   "http://181.78.8.199:8000/play/a0fo/index.m3u8"
+   "http://181.78.8.199:8000/play/a0fo/index.m3u8",
+   "https://cdnbarinas.tvzamora.com/antv/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Anwar TV2",
@@ -12253,7 +12295,7 @@
   "urls": [
    "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "A Para",
@@ -12679,7 +12721,7 @@
   "urls": [
    "https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Ardeal TV",
@@ -13882,7 +13924,7 @@
   "urls": [
    "https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Atacama Noticias",
@@ -14003,7 +14045,7 @@
   "urls": [
    "https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Atlanta Channel",
@@ -14056,7 +14098,7 @@
   "urls": [
    "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Atlas",
@@ -14476,7 +14518,7 @@
   "urls": [
    "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Audiokiss",
@@ -14516,7 +14558,7 @@
   "urls": [
    "https://canal.aupurtv.co/live/stream/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "aurLife HD",
@@ -14884,7 +14926,7 @@
   "urls": [
    "http://138.201.201.47//playlist.php?id=avtoradio_fm"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Awaaz India TV",
@@ -15036,7 +15078,7 @@
    "http://znty.dyndns.org:5010/hls/axn.m3u8",
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538838100d0590731cf6d"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "AXN Asia",
@@ -15064,7 +15106,7 @@
   "urls": [
    "http://46.244.99.71:8181/stream/35/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "AXN Black",
@@ -15200,7 +15242,7 @@
   "urls": [
    "http://46.244.99.71:8181/stream/50/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "AXN White",
@@ -15343,7 +15385,7 @@
   "urls": [
    "https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Azahares Radiovisual Multimedia",
@@ -15409,7 +15451,7 @@
   "urls": [
    "http://200.115.120.1:8000/play/ca020/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Az Mundo",
@@ -15709,7 +15751,7 @@
   "urls": [
    "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "BabyFirst",
@@ -15774,6 +15816,7 @@
    "http://138.121.15.230:9002/BABY-TV/index.m3u8",
    "http://181.78.12.119:16123/play/ch01/index.m3u8",
    "https://cdnbarinas.tvzamora.com/babytv/index.m3u8",
+   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
    "https://saran-live.ercdn.net/babytv/index.m3u8"
   ],
   "online": true
@@ -16056,7 +16099,7 @@
   "urls": [
    "https://live-3.otcnet.ru/Balapan/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Balaton TV",
@@ -16353,7 +16396,7 @@
   "urls": [
    "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Baraem",
@@ -17891,7 +17934,7 @@
   "urls": [
    "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "beIN Sports News",
@@ -18113,7 +18156,7 @@
   "urls": [
    "https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Bella Abanquina TV",
@@ -18126,7 +18169,7 @@
   "urls": [
    "https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bellator MMA",
@@ -18191,7 +18234,7 @@
   "urls": [
    "http://138.201.201.47/playlist.php?id=belsattv"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bem Mais TV",
@@ -18351,7 +18394,7 @@
    "https://acceso.mediosdecostarica.com:3873/multi_live/play.m3u8",
    "https://acceso.mediosdecostarica.com:3873/live/bestclasicostvlive.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Best of BATV Channel",
@@ -19288,7 +19331,7 @@
   "urls": [
    "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BIG Community Channel",
@@ -19301,7 +19344,7 @@
   "urls": [
    "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Big Magic",
@@ -19334,8 +19377,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Sports",
+  "group": "Sports",
   "guide": "tvtv.us",
   "urls": [
    "http://23.237.104.106:8080/USA_BTN/index.m3u8"
@@ -19411,7 +19454,7 @@
   "urls": [
    "https://bihor-tv.ro/hls/bihortv.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bi Kanal",
@@ -19516,7 +19559,7 @@
    "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8",
    "https://dethich.pw/lamdong2/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bio Bio TV",
@@ -19995,7 +20038,7 @@
    "https://flv.intechmedia.net/live/ch112.m3u8",
    "http://175.158.57.130:8888/stream/channelid/1402218159"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BNN Bloomberg",
@@ -20313,7 +20356,7 @@
   "urls": [
    "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Bolivia TV",
@@ -20340,6 +20383,7 @@
   "guide": "",
   "urls": [
    "http://190.181.61.93:8000/play/a00j/index.m3u8",
+   "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
    "http://15.204.246.24:8080/BolivisionHD/index.m3u8",
    "https://d135ohnuotzzyo.cloudfront.net/index.m3u8"
   ],
@@ -20424,7 +20468,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bom Cine",
@@ -20451,7 +20495,7 @@
    "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8",
    "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bonanza",
@@ -20478,7 +20522,7 @@
   "urls": [
    "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "bon appetit",
@@ -20701,7 +20745,7 @@
   "urls": [
    "https://hls.botflix.tv/radioo/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Botflix TV",
@@ -20714,7 +20758,7 @@
   "urls": [
    "https://hls.botflix.tv/tv/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Bouke",
@@ -20822,7 +20866,7 @@
   "urls": [
    "https://buenapark.cablecast.tv/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BPX TV Radio",
@@ -21143,7 +21187,7 @@
   "urls": [
    "http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BRIDGE Soul",
@@ -22072,7 +22116,7 @@
   "urls": [
    "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BX Culture",
@@ -22085,7 +22129,7 @@
   "urls": [
    "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BX Inform",
@@ -22098,7 +22142,7 @@
   "urls": [
    "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BX Inspire",
@@ -22111,7 +22155,7 @@
   "urls": [
    "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BX Omni",
@@ -22124,7 +22168,7 @@
   "urls": [
    "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "BYU TV",
@@ -22261,7 +22305,7 @@
    "http://15.204.246.24:8080/CadenaAHD/index.m3u8",
    "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Cadena Elite Granada",
@@ -22717,7 +22761,7 @@
   "urls": [
    "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 2 Gualeguay",
@@ -22756,7 +22800,7 @@
   "urls": [
    "https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 2 NexTV Rafaela",
@@ -22887,7 +22931,7 @@
   "urls": [
    "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Canal 3 Pinamar",
@@ -22940,7 +22984,7 @@
    "http://45.186.106.207:8000/play/a09t/index.m3u8",
    "https://alba-cr-repretel-c4.stream.mediatiquestream.com/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 4",
@@ -23018,7 +23062,7 @@
   "urls": [
    "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 4 Posadas",
@@ -23057,7 +23101,7 @@
   "urls": [
    "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 4 Teleaire",
@@ -23151,7 +23195,7 @@
   "urls": [
    "https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 5 Puerto Montt",
@@ -23310,7 +23354,7 @@
    "https://guastream.com:3695/stream/play.m3u8",
    "http://200.115.120.1:8000/play/ca112/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 7 Boaco",
@@ -23443,7 +23487,7 @@
   "urls": [
    "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 8 Mar del Plata",
@@ -23482,7 +23526,7 @@
   "urls": [
    "http://181.78.21.38:8000/play/a0df/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 8 TV+",
@@ -23694,7 +23738,7 @@
   "urls": [
    "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 10 Emporda",
@@ -23852,7 +23896,7 @@
   "urls": [
    "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 12 Web",
@@ -23866,7 +23910,7 @@
    "https://5f700d5b2c46f.streamlock.net/madryntv/madryntv/playlist.m3u8",
    "https://nd106.republicaservers.com:4433/c7827.mp4"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 13",
@@ -24236,7 +24280,7 @@
   "urls": [
    "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 25 Jundiai",
@@ -24249,7 +24293,7 @@
   "urls": [
    "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Canal 25 TV Barbastro",
@@ -24472,7 +24516,7 @@
   "urls": [
    "https://canal.mediaserver.com.co/live/telemorisco.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 56 Castellon",
@@ -24537,7 +24581,7 @@
   "urls": [
    "https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal 79 La Costa",
@@ -24829,7 +24873,7 @@
   "urls": [
    "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Canal Cvision",
@@ -24974,7 +25018,7 @@
   "urls": [
    "https://secure5.todostreaming.es/live/division-alm.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal Dos",
@@ -25152,7 +25196,7 @@
   "urls": [
    "https://guapa-live.argosworkspace.com/guapa/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal Guia ABE",
@@ -25265,7 +25309,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Canal Latino 54",
@@ -25384,7 +25428,7 @@
   "urls": [
    "https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Canal Metropolitano de Noticias",
@@ -25584,7 +25628,7 @@
    "http://46.149.191.219:9106/play/a01g",
    "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Canal+ Domo",
@@ -26465,7 +26509,7 @@
   "urls": [
    "https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Capital TV",
@@ -26692,7 +26736,7 @@
   "urls": [
    "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Car Chase",
@@ -26954,7 +26998,8 @@
   "urls": [
    "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
    "http://45.173.12.70:8000/play/a0hh",
-   "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8"
+   "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8",
+   "http://200.50.155.180:8010/play/cartoonito/index.m3u8"
   ],
   "online": true
  },
@@ -27131,7 +27176,7 @@
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c",
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2672740913728a31b548ec"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Caruban TV",
@@ -27275,7 +27320,7 @@
   "urls": [
    "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Catve Master TV",
@@ -28411,7 +28456,7 @@
   "urls": [
    "http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CDM Internacional",
@@ -28477,7 +28522,7 @@
   "urls": [
    "https://eu1.servers10.com:8081/ceacom/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Cekmekoy TV",
@@ -28863,7 +28908,7 @@
   "urls": [
    "https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Ch4Teen Documentary",
@@ -28943,7 +28988,7 @@
   "urls": [
    "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Chandel TV",
@@ -28956,7 +29001,7 @@
   "urls": [
    "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Channel 4",
@@ -29385,7 +29430,7 @@
   "urls": [
    "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Channel 24",
@@ -30084,7 +30129,7 @@
   "urls": [
    "https://v2.tustreaming.cl/chiloered/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "China Channel",
@@ -30522,6 +30567,19 @@
   "online": true
  },
  {
+  "name": "Cine.Ar",
+  "logo": "",
+  "country": "AR",
+  "country_name": "Argentina",
+  "category": "Movies",
+  "group": "Movies",
+  "guide": "mi.tv",
+  "urls": [
+   "http://200.50.155.180:8010/play/a0h12/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "Cine aventura",
   "logo": "",
   "country": "US",
@@ -30766,7 +30824,7 @@
   "urls": [
    "https://live.colatvromania.com/cinemaraton/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Cinemaraton Plus",
@@ -30955,7 +31013,7 @@
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
    "http://99.27.51.147/CineClassic/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Cine Premiere",
@@ -31247,7 +31305,7 @@
   "urls": [
    "https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Cira TV",
@@ -31708,7 +31766,7 @@
   "urls": [
    "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "City of Pompano Beach",
@@ -31840,7 +31898,7 @@
   "urls": [
    "https://whittier.cablecast.tv/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "City Vision Kannur",
@@ -32347,7 +32405,7 @@
   "urls": [
    "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CMAC 2",
@@ -32360,7 +32418,7 @@
   "urls": [
    "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CMAC 3",
@@ -32373,7 +32431,7 @@
   "urls": [
    "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "C Malayalam TV",
@@ -32626,7 +32684,7 @@
   "urls": [
    "https://freem3u.xyz/api/live/play.m3u8?vid=9855"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "CNBC Awaaz",
@@ -32691,7 +32749,7 @@
   "urls": [
    "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CNBC Mongolia",
@@ -32866,7 +32924,7 @@
    "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
    "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CNews",
@@ -33002,7 +33060,7 @@
   "urls": [
    "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CNN International",
@@ -33443,7 +33501,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Comedy Central",
@@ -33717,7 +33775,7 @@
   "urls": [
    "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Company TV",
@@ -33769,7 +33827,7 @@
   "urls": [
    "https://concordca.cablecast.tv/live/stream-2/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Condavision",
@@ -33872,7 +33930,8 @@
   "group": "General",
   "guide": "",
   "urls": [
-   "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
+   "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
+   "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8"
   ],
   "online": true
  },
@@ -33900,7 +33959,7 @@
   "urls": [
    "https://stream.conexion.com.ve:3468/hybrid/play.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Congo Planet Television",
@@ -34338,7 +34397,7 @@
   "urls": [
    "https://irctv.cablecast.tv/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Coto Brus TV",
@@ -35208,7 +35267,7 @@
   "urls": [
    "https://cdnfox.hostlagarto.com/cct49/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "CTV 2 Atlantic",
@@ -35819,7 +35878,8 @@
   "group": "News, Education",
   "guide": "",
   "urls": [
-   "https://hls.dabangasudan.org/hls/stream.m3u8"
+   "https://hls.dabangasudan.org/hls/stream.m3u8",
+   "http://edge01.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8"
   ],
   "online": true
  },
@@ -36371,7 +36431,7 @@
    "https://vmttv.dpdns.org/tv360?id=davinci-hd",
    "https://freem3u.xyz/api/live/play.m3u8?vid=214"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Daystar TV",
@@ -37830,7 +37890,7 @@
   "urls": [
    "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Detroit Channel 21",
@@ -37843,7 +37903,7 @@
   "urls": [
    "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Detroit Channel 22",
@@ -37856,7 +37916,7 @@
   "urls": [
    "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Detroit Channel 68",
@@ -37869,7 +37929,7 @@
   "urls": [
    "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Detvora+",
@@ -37934,7 +37994,7 @@
   "urls": [
    "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Dhamma TV",
@@ -38136,7 +38196,7 @@
   "urls": [
    "https://cdn.bulgariatv.workers.dev/diemasport.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Dien Bien TV",
@@ -38227,7 +38287,7 @@
   "urls": [
    "https://live.colatvromania.com/digianimalw/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Digi Life",
@@ -38240,7 +38300,7 @@
   "urls": [
    "https://live.colatvromania.com/digilife/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "DigiNetCinema.az",
@@ -38332,7 +38392,7 @@
   "urls": [
    "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Digital Congo TV",
@@ -38371,7 +38431,7 @@
   "urls": [
    "https://live.colatvromania.com/digiworld/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Dijlah TV",
@@ -38864,7 +38924,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Disney Channel",
@@ -39056,7 +39116,7 @@
    "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8",
    "https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Disney Junior",
@@ -39073,7 +39133,7 @@
    "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
    "http://212.5.144.156/disneyjr/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Disney TV",
@@ -39099,7 +39159,7 @@
   "urls": [
    "http://185.227.34.179:8080/disney-xd/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Disney XD",
@@ -39113,7 +39173,7 @@
    "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
    "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "District of Columbia Network",
@@ -39568,6 +39628,45 @@
   "online": true
  },
  {
+  "name": "DMAX",
+  "logo": "",
+  "country": "UK",
+  "country_name": "United Kingdom",
+  "category": "Lifestyle",
+  "group": "Lifestyle",
+  "guide": "virgintvgo.virginmedia.com",
+  "urls": [
+   "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "DMC",
+  "logo": "",
+  "country": "EG",
+  "country_name": "Egypt",
+  "category": "General",
+  "group": "General",
+  "guide": "tv.sfr.fr",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "DMC Drama",
+  "logo": "",
+  "country": "EG",
+  "country_name": "Egypt",
+  "category": "Series",
+  "group": "Series",
+  "guide": "tv.sfr.fr",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "DMF",
   "logo": "",
   "country": "DE",
@@ -39711,7 +39810,7 @@
    "http://178.134.1.158:8081/doktor/index.m3u8",
    "http://31.148.48.15/Doktor/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Doctor Who Classic",
@@ -40075,7 +40174,7 @@
   "urls": [
    "http://dopachannel.truegse.com/live/dopatv03.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Dorama",
@@ -40209,7 +40308,7 @@
    "https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8",
    "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "DR2",
@@ -40289,7 +40388,7 @@
   "urls": [
    "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Dream Turk",
@@ -40516,7 +40615,7 @@
   "urls": [
    "https://vps122407.serveur-vps.net/hls/drtv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Dry Bar Comedy+",
@@ -41216,7 +41315,7 @@
   "urls": [
    "https://live.eac-news.com/LiveApp/streams/eacnews.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Eagle News",
@@ -41468,7 +41567,7 @@
   "urls": [
    "https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "EBS Plus 1",
@@ -41598,7 +41697,7 @@
   "urls": [
    "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Economy Channel",
@@ -41850,7 +41949,7 @@
   "urls": [
    "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Egyker TV",
@@ -42335,6 +42434,19 @@
   "online": true
  },
  {
+  "name": "El Hayat TV",
+  "logo": "",
+  "country": "DZ",
+  "country_name": "Algeria",
+  "category": "General",
+  "group": "General",
+  "guide": "sat.tv",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "El-Heddaf TV",
   "logo": "",
   "country": "DZ",
@@ -42782,7 +42894,7 @@
   "urls": [
    "https://avr.host247.net/live/emantv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Emanuel TV",
@@ -43106,7 +43218,7 @@
   "urls": [
    "https://edge.essastream.com/enntivision/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "ENT Channel",
@@ -43270,7 +43382,7 @@
    "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8",
    "https://v4.tustreaming.cl/edusauriotv/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Epic Bharat",
@@ -43499,7 +43611,7 @@
   "urls": [
    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Ertis",
@@ -44699,7 +44811,7 @@
   "urls": [
    "http://45.186.240.164:9000/stream/54/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Eurocom",
@@ -45072,7 +45184,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Eurosport 4K Czechia",
@@ -45098,7 +45210,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Eurosport",
@@ -45163,7 +45275,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Eurovision Sport",
@@ -45348,6 +45460,7 @@
    "http://45.228.234.9:8000/play/a06v/index.m3u8",
    "http://186.33.57.100:8000/play/a20k/index.m3u8",
    "http://38.250.174.39:8199/play/a02y/index.m3u8",
+   "https://streaming.sattvgo.com.br/EWTN/playlist.m3u8",
    "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8",
    "https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8"
   ],
@@ -45797,7 +45910,7 @@
   "urls": [
    "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Fajer TV 1",
@@ -45996,7 +46109,7 @@
   "urls": [
    "https://avr.host247.net/live/FarmodaTV/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Faro de Santidad TV",
@@ -46049,7 +46162,7 @@
    "https://stream.farra.com.py/live/farra_low.m3u8",
    "http://159.203.148.226/live/farra.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Farscape",
@@ -46365,7 +46478,7 @@
   "urls": [
    "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "FCTV",
@@ -46378,7 +46491,7 @@
   "urls": [
    "https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Fear Factor",
@@ -46446,7 +46559,7 @@
   "urls": [
    "https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "FEM3",
@@ -46511,7 +46624,7 @@
   "urls": [
    "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "FEVA TV",
@@ -46576,7 +46689,7 @@
   "urls": [
    "https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Ficom Channel",
@@ -46958,7 +47071,7 @@
    "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608",
    "https://live.colatvromania.com/filmmania/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Film Now",
@@ -47210,7 +47323,8 @@
   "group": "Outdoor",
   "guide": "mi.tv",
   "urls": [
-   "http://170.83.16.50/FISH_TV/index.m3u8"
+   "http://170.83.16.50/FISH_TV/index.m3u8",
+   "https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8"
   ],
   "online": true
  },
@@ -47435,7 +47549,7 @@
   "urls": [
    "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Folk Klub TV",
@@ -47854,7 +47968,7 @@
   "urls": [
    "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Fortuna TV",
@@ -47894,7 +48008,7 @@
   "urls": [
    "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Foursquare TV",
@@ -50232,7 +50346,7 @@
   "urls": [
    "https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Gillette Public Access Television Channel 190",
@@ -50245,7 +50359,7 @@
   "urls": [
    "https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Gillette Public Access Television Channel 192",
@@ -50258,7 +50372,7 @@
   "urls": [
    "https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Giornale Radio TV",
@@ -50687,7 +50801,7 @@
   "urls": [
    "https://srv1964792.hstgr.cloud/tv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "GMM 25",
@@ -51455,7 +51569,7 @@
   "urls": [
    "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "GO-TV Canale 163",
@@ -51547,7 +51661,7 @@
    "https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8",
    "https://live20.bozztv.com/akamaissh101/ssh101/grandetv2240/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Gran TV",
@@ -52179,7 +52293,7 @@
   "urls": [
    "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Gugudde TV",
@@ -52589,7 +52703,7 @@
    "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
    "https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Hala London",
@@ -52695,7 +52809,7 @@
   "urls": [
    "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Hamburg 1",
@@ -53032,7 +53146,7 @@
   "urls": [
    "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Hasbro Legends",
@@ -53206,8 +53320,8 @@
   "logo": "",
   "country": "PL",
   "country_name": "Poland",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "programtv.onet.pl",
   "urls": [
    "http://185.227.34.179:8080/hbo-3-hd/index.m3u8"
@@ -53219,8 +53333,8 @@
   "logo": "",
   "country": "RO",
   "country_name": "Romania",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "programetv.ro",
   "urls": [
    "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8"
@@ -53369,8 +53483,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "reportv.com.ar",
   "urls": [
    "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8",
@@ -53424,8 +53538,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "reportv.com.ar",
   "urls": [
    "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
@@ -53479,8 +53593,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "reportv.com.ar",
   "urls": [
    "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
@@ -53515,7 +53629,7 @@
   "urls": [
    "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "HC2 TV",
@@ -53541,7 +53655,7 @@
   "urls": [
    "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "HCTV Government Channel",
@@ -53554,7 +53668,7 @@
   "urls": [
    "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "HCTV Public Access Channel",
@@ -53567,7 +53681,7 @@
   "urls": [
    "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "HD365 TV",
@@ -53689,7 +53803,7 @@
   "urls": [
    "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Hegyvidek TV",
@@ -53730,7 +53844,7 @@
   "urls": [
    "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Helene et les garcons",
@@ -53924,7 +54038,7 @@
   "urls": [
    "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "HGTV",
@@ -53950,7 +54064,7 @@
   "urls": [
    "http://46.244.99.71:8181/stream/18/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "HGTV",
@@ -54511,7 +54625,7 @@
   "urls": [
    "http://212.5.144.156:8080/history/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "History Asia",
@@ -54653,7 +54767,7 @@
   "urls": [
    "https://freem3u.xyz/api/live/play.m3u8?vid=32"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Hi-YAH!",
@@ -54693,7 +54807,7 @@
   "urls": [
    "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "HLAM-DTV",
@@ -55021,7 +55135,7 @@
   "urls": [
    "https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "HMI PROMZ NEWS",
@@ -55265,7 +55379,7 @@
   "urls": [
    "http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Home 4K",
@@ -55719,7 +55833,7 @@
   "urls": [
    "https://1206618505.rsc.cdn77.org/LS-ATL-59020-1/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Hot Bench",
@@ -56645,7 +56759,7 @@
   "urls": [
    "https://ibc.massstream.net/IBC2/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "IBC Tamil",
@@ -56658,7 +56772,7 @@
   "urls": [
    "https://ibc.massstream.net/IBC/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "IBM Soul TV",
@@ -57296,7 +57410,7 @@
   "urls": [
    "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "ImamHusseinTV1.iq",
@@ -57574,7 +57688,7 @@
   "urls": [
    "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Impossible Quiz Show",
@@ -58578,7 +58692,7 @@
   "urls": [
    "http://212.5.144.156:8080/id/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Investigation Discovery Europe",
@@ -59586,7 +59700,7 @@
    "https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8",
    "https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "IVC",
@@ -59935,7 +60049,7 @@
   "urls": [
    "https://foxkidstv.be:3369/stream/play.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "JARABACOA TV",
@@ -60160,7 +60274,7 @@
   "urls": [
    "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "JEMR TV",
@@ -60270,7 +60384,7 @@
   "urls": [
    "https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Jiangsu City Channel",
@@ -60570,7 +60684,7 @@
   "urls": [
    "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "JimJam",
@@ -60597,7 +60711,7 @@
    "http://212.5.144.156:8080/jimjam/index.m3u8",
    "http://158.160.149.81:8080/269/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Jingmen Comprehensive News Channel",
@@ -61363,7 +61477,7 @@
    "http://190.93.224.42/JUSTICIA-TV/index.m3u8",
    "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/justicia.stream/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Juwelo",
@@ -61454,7 +61568,7 @@
   "urls": [
    "https://k100streymi.mbl.is/beint/k100/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Kaback TV",
@@ -61766,7 +61880,7 @@
   "urls": [
    "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Kanaal Z",
@@ -62195,7 +62309,7 @@
   "urls": [
    "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Kanal V",
@@ -62221,7 +62335,7 @@
   "urls": [
    "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Kan Educational",
@@ -62234,7 +62348,7 @@
   "urls": [
    "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Kangba TV",
@@ -63250,7 +63364,7 @@
   "urls": [
    "http://origin5.mediacdn.ru/live/kidstv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Kids Zone",
@@ -63774,7 +63888,7 @@
   "urls": [
    "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Klape i Tambure TV",
@@ -64282,7 +64396,7 @@
   "urls": [
    "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Kordestan TV",
@@ -64973,7 +65087,7 @@
   "urls": [
    "https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Kurir TV",
@@ -65243,7 +65357,7 @@
   "urls": [
    "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "La 100",
@@ -66044,7 +66158,7 @@
   "urls": [
    "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Larivision TV",
@@ -66230,7 +66344,7 @@
   "urls": [
    "https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Latina",
@@ -66859,7 +66973,7 @@
   "urls": [
    "https://lnmlive.com/live/lnmtv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "LenTV24",
@@ -67043,7 +67157,7 @@
   "urls": [
    "https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "LGTV",
@@ -67315,7 +67429,7 @@
   "urls": [
    "https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Light Channel",
@@ -67341,7 +67455,7 @@
   "urls": [
    "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Lila TV Pencahue",
@@ -67460,7 +67574,7 @@
    "https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8",
    "https://5d79ae45bc63b.streamlock.net/Liratv/Liratv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Litoral Atlantico HD",
@@ -68982,7 +69096,7 @@
   "urls": [
    "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "M6 Music",
@@ -69305,7 +69419,7 @@
   "urls": [
    "https://magicatv.4pu.com/hls/stream.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Magic PowerRadio",
@@ -69608,7 +69722,7 @@
   "urls": [
    "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Maincast Sport",
@@ -69946,7 +70060,7 @@
   "urls": [
    "https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Manas TV",
@@ -72121,7 +72235,7 @@
   "urls": [
    "https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Media Vision Live TV",
@@ -72227,7 +72341,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Med kniven for struben",
@@ -72562,7 +72676,7 @@
   "urls": [
    "https://meialai.iptelevishion.com/meialai/2/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Meie TV Mali",
@@ -72998,7 +73112,7 @@
   "urls": [
    "https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Metro TV",
@@ -73582,7 +73696,7 @@
   "urls": [
    "https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Millet",
@@ -73701,7 +73815,7 @@
   "urls": [
    "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "MINFAV TV",
@@ -74077,7 +74191,7 @@
    "https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8",
    "https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Mision ELTV",
@@ -74370,7 +74484,7 @@
   "urls": [
    "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Mnau TV",
@@ -74690,7 +74804,7 @@
   "urls": [
    "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Moj TV",
@@ -74850,7 +74964,7 @@
   "urls": [
    "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Monroe Community Media Public Access Channel",
@@ -74863,7 +74977,7 @@
   "urls": [
    "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Monroe County TV",
@@ -74960,7 +75074,7 @@
   "urls": [
    "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Montones TV",
@@ -75718,7 +75832,7 @@
    "https://asia.sipradius.net/cache/SEAGames4/master.m3u8",
    "https://mrtvott.com/cache/MRTV-HD/master.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "MRTV Entertainment",
@@ -75757,7 +75871,7 @@
   "urls": [
    "https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "MRTV NRC",
@@ -75783,7 +75897,7 @@
   "urls": [
    "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "MRVTV Channel 44",
@@ -76171,7 +76285,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F8342374230cdd9e7b7646"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "MTV",
@@ -76431,7 +76545,7 @@
   "urls": [
    "https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "MTV Jerseys",
@@ -78514,7 +78628,7 @@
   "urls": [
    "http://212.5.144.156:8080/natgeo/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "National Geographic Latin America",
@@ -80291,7 +80405,7 @@
   "urls": [
    "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "News 24",
@@ -81333,7 +81447,7 @@
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
    "http://185.77.12.179:9981/stream/channelid/788918401?profile=pass"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Nickelodeon",
@@ -81347,7 +81461,7 @@
    "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b",
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5189779876700e71d303b"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Nickelodeon",
@@ -81361,7 +81475,7 @@
    "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f",
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F398241518529a84217dd1f"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Nickelodeon",
@@ -81671,7 +81785,7 @@
    "http://212.5.144.156:8080/nickjr/index.m3u8",
    "http://tvsen7.aynascope.net/nickjr/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Nick Jr. Arabia",
@@ -82331,7 +82445,7 @@
   "urls": [
    "https://nogoumtv.nrpstream.com/hls/stream.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Nolly Africa",
@@ -82507,7 +82621,7 @@
    "https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8",
    "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Norte TV",
@@ -84278,7 +84392,7 @@
   "urls": [
    "https://hls.newworldtv.com/nw-economie/video/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "NW Info 2",
@@ -84291,7 +84405,7 @@
   "urls": [
    "https://hls.newworldtv.com/nw-info-2/video/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "NW Info",
@@ -84304,7 +84418,7 @@
   "urls": [
    "https://hls.newworldtv.com/nw-info/video/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "NW Magazine",
@@ -84317,7 +84431,7 @@
   "urls": [
    "https://hls.newworldtv.com/nw-magazine/video/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "NYXT",
@@ -84440,7 +84554,7 @@
   "urls": [
    "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "OBB TV",
@@ -84625,7 +84739,7 @@
    "https://5f11919dca3bd.streamlock.net/odeonjump/_definst_/odeonjump/playlist.m3u8",
    "https://streaming.softwarecreation.it/Odeon/Odeon/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "O Dia TV",
@@ -86177,7 +86291,7 @@
   "urls": [
    "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "ON Movies",
@@ -86242,7 +86356,7 @@
   "urls": [
    "https://freem3u.xyz/api/live/play.m3u8?vid=136"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "On Patrol: Live",
@@ -86269,7 +86383,7 @@
   "urls": [
    "https://vmttv.dpdns.org/tv360?id=175"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "ON Sports",
@@ -86928,6 +87042,32 @@
   "online": true
  },
  {
+  "name": "OSN Family",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "Family",
+  "group": "Family",
+  "guide": "",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "OSN Mezze",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "Documentary",
+  "group": "Documentary",
+  "guide": "osn.com",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "OSN Movies Action",
   "logo": "",
   "country": "AE",
@@ -86936,9 +87076,88 @@
   "group": "Movies",
   "guide": "osn.com",
   "urls": [
-   "http://116.90.120.151:8000/play/a0ax/index.m3u8"
+   "http://116.90.120.151:8000/play/a0ax/index.m3u8",
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8"
   ],
-  "online": false
+  "online": true
+ },
+ {
+  "name": "OSN Movies Hollywood",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "Movies",
+  "group": "Movies",
+  "guide": "osn.com",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "OSN Movies Premiere",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "Movies",
+  "group": "Movies",
+  "guide": "osn.com",
+  "urls": [
+   "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "OSN Series Prime",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "Series",
+  "group": "Series",
+  "guide": "",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "OSN Showcase",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "General",
+  "group": "General",
+  "guide": "osn.com",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "OSN Yahala",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "Entertainment",
+  "group": "Entertainment",
+  "guide": "tvtv.us",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "OSN Yahala Bil Arabi",
+  "logo": "",
+  "country": "AE",
+  "country_name": "United Arab Emirates",
+  "category": "",
+  "group": "Uncategorized",
+  "guide": "osn.com",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
+  ],
+  "online": true
  },
  {
   "name": "Osorno TV",
@@ -87371,7 +87590,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Pacific Island Network",
@@ -87668,7 +87887,7 @@
   "urls": [
    "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Panc TV",
@@ -88974,7 +89193,7 @@
   "urls": [
    "https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Periyar Vision",
@@ -89837,7 +90056,7 @@
   "urls": [
    "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Planet Fun",
@@ -93970,7 +94189,7 @@
   "urls": [
    "https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Polar TV",
@@ -94110,7 +94329,7 @@
    "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=",
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Polsat JimJam",
@@ -94818,7 +95037,7 @@
   "urls": [
    "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "PPP TV",
@@ -95001,7 +95220,7 @@
   "urls": [
    "http://138.201.201.47//playlist.php?id=pravda_lviv"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Premier Sports 2",
@@ -95134,7 +95353,7 @@
   "urls": [
    "https://live.colatvromania.com/primacomedy/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Prima Cool",
@@ -95173,7 +95392,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Prima Krimi",
@@ -95637,7 +95856,7 @@
   "urls": [
    "https://live.colatvromania.com/procinema/manifest"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Proclamacion TV",
@@ -96538,7 +96757,7 @@
   "urls": [
    "https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Puntland TV",
@@ -97129,7 +97348,7 @@
   "urls": [
    "https://player.qtv.gm/hls/live.stream.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "QU4TRE Liege Media",
@@ -97566,7 +97785,7 @@
   "urls": [
    "https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Raajje TV",
@@ -97661,7 +97880,7 @@
   "urls": [
    "https://www.streaming.radartv.co.id/hls/test.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Radar Tasikmalaya TV",
@@ -97674,7 +97893,7 @@
   "urls": [
    "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Rada TV",
@@ -97889,7 +98108,7 @@
   "urls": [
    "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio America Estereo Ibarra",
@@ -97955,7 +98174,7 @@
   "urls": [
    "https://v2.tustreaming.cl/radioancoatv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio Ancon",
@@ -97981,7 +98200,7 @@
   "urls": [
    "https://tvdatta.com:3578/live/antenaunolive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio Armonia TV",
@@ -98150,7 +98369,7 @@
   "urls": [
    "https://videostream.chileservidores.com:8081/chiloe1/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio Chisinau",
@@ -98687,7 +98906,7 @@
   "urls": [
    "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "RadioMensaje TV",
@@ -98817,7 +99036,7 @@
   "urls": [
    "https://tv.telselec.cl:3376/live/nublefmlive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio Number One",
@@ -98999,7 +99218,7 @@
   "urls": [
    "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio Romania 3Net",
@@ -99522,7 +99741,7 @@
   "urls": [
    "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Radio TV Neuquen",
@@ -99535,7 +99754,7 @@
   "urls": [
    "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "RadioTV Oriente",
@@ -100518,7 +100737,7 @@
   "urls": [
    "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "RA Television",
@@ -101213,7 +101432,7 @@
   "urls": [
    "http://178.134.1.158:8081/red/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "RedADvenir TV",
@@ -101324,7 +101543,7 @@
   "urls": [
    "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Red DTV",
@@ -101448,7 +101667,7 @@
   "urls": [
    "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Rede Minas",
@@ -101475,7 +101694,7 @@
   "urls": [
    "https://isaocorp.cloudecast.com/ngt/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Rede RC",
@@ -101586,7 +101805,7 @@
   "urls": [
    "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Red Line",
@@ -102928,7 +103147,7 @@
   "urls": [
    "https://video.rionitv.com/hls/live2/rioni2.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Rioni TV",
@@ -102941,7 +103160,7 @@
   "urls": [
    "https://video.rionitv.com/hls/live/rioni.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Ritmu TV",
@@ -104516,7 +104735,7 @@
   "urls": [
    "https://media.neuquen.gov.ar/rtn/television/media.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "RTN",
@@ -104664,7 +104883,7 @@
   "urls": [
    "https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "RTP Acores",
@@ -105395,7 +105614,7 @@
   "urls": [
    "https://tv.rtvnp.rs/stream.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "RTV Nuble",
@@ -106417,7 +106636,7 @@
    "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/iptv_hd_abr_v1.mpd",
    "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/hevc_iptv_mse_v0.mpd"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Saab TV",
@@ -107282,7 +107501,7 @@
    "https://live.bradosti.net/live/samaraweb_playlist.m3u8",
    "https://samarra.tv/proxy.php/hls/main3/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Samiaki TV",
@@ -108045,7 +108264,7 @@
   "urls": [
    "https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Satsang TV",
@@ -108099,7 +108318,7 @@
   "urls": [
    "https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Savoir media",
@@ -108243,7 +108462,7 @@
   "urls": [
    "https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "SBT Cuiaba",
@@ -108269,7 +108488,7 @@
   "urls": [
    "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "SBT Kids",
@@ -108452,8 +108671,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Religious",
+  "group": "Religious",
   "guide": "",
   "urls": [
    "https://stream-losangeles.scientology.org/master.m3u8",
@@ -108805,7 +109024,7 @@
   "urls": [
    "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "SEA TV",
@@ -109095,7 +109314,7 @@
   "urls": [
    "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "SensaCine TV x Pluto",
@@ -110853,7 +111072,7 @@
   "urls": [
    "https://webprod.sipse.com.mx:8080/show/tvcun.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Sirasa TV",
@@ -110893,7 +111112,7 @@
   "urls": [
    "https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Sirippoli TV",
@@ -111460,7 +111679,7 @@
   "urls": [
    "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Sky Sport Golf",
@@ -112266,7 +112485,7 @@
   "urls": [
    "https://sproxy.solotv.cl/hls/live/fhd.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Solovyov Live",
@@ -112307,7 +112526,7 @@
   "urls": [
    "https://stream.solmediaeg.com/soltv/soltv.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Sol TV",
@@ -112347,7 +112566,7 @@
    "http://rtmp.info:1935/soltv/envivo/playlist.m3u8",
    "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Soltvadkerti Televizio",
@@ -112399,7 +112618,7 @@
   "urls": [
    "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Sonar Bangla",
@@ -112464,7 +112683,7 @@
   "urls": [
    "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Sonic TV",
@@ -113520,7 +113739,7 @@
    "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
    "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Speedline TV",
@@ -113533,7 +113752,7 @@
   "urls": [
    "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "SPEEDVISION",
@@ -113935,7 +114154,7 @@
   "urls": [
    "https://live-3.otcnet.ru/sportivny/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Sport+ Qazaqstan",
@@ -114306,6 +114525,19 @@
   "urls": [
    "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
    "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "SSBC TV",
+  "logo": "",
+  "country": "SS",
+  "country_name": "South Sudan",
+  "category": "General",
+  "group": "General",
+  "guide": "",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8"
   ],
   "online": true
  },
@@ -114945,8 +115177,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "tvtv.us",
   "urls": [
    "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
@@ -114971,8 +115203,8 @@
   "logo": "",
   "country": "US",
   "country_name": "United States",
-  "category": "",
-  "group": "Uncategorized",
+  "category": "Movies",
+  "group": "Movies",
   "guide": "ontvtonight.com",
   "urls": [
    "http://168.228.44.241:9998/play/a0e1/index.m3u8"
@@ -115003,7 +115235,7 @@
   "urls": [
    "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Steiermark TV",
@@ -115441,7 +115673,7 @@
   "urls": [
    "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Stockton Gov TV",
@@ -116011,7 +116243,7 @@
    "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
    "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Sud1ere",
@@ -116035,7 +116267,8 @@
   "group": "Uncategorized",
   "guide": "sat.tv",
   "urls": [
-   "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8"
+   "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
+   "http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8"
   ],
   "online": true
  },
@@ -116109,7 +116342,7 @@
   "urls": [
    "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "SUMtv English",
@@ -116229,7 +116462,7 @@
   "urls": [
    "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "SunuLabel TV",
@@ -116756,7 +116989,7 @@
    "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
    "https://stream.sscloud7.com/live/suriyantv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Suriya TV",
@@ -117880,7 +118113,7 @@
    "http://178.134.1.158:8081/t24/index.m3u8",
    "https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TA3",
@@ -118556,6 +118789,19 @@
   "online": true
  },
  {
+  "name": "Tayba TV",
+  "logo": "",
+  "country": "SD",
+  "country_name": "Sudan",
+  "category": "General",
+  "group": "General",
+  "guide": "",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "Tay Ninh TV",
   "logo": "",
   "country": "VN",
@@ -118827,6 +119073,20 @@
   "online": true
  },
  {
+  "name": "TCM Middle East",
+  "logo": "",
+  "country": "US",
+  "country_name": "United States",
+  "category": "Movies",
+  "group": "Movies",
+  "guide": "",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
+   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8"
+  ],
+  "online": true
+ },
+ {
   "name": "TCT",
   "logo": "",
   "country": "US",
@@ -118892,7 +119152,7 @@
   "urls": [
    "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TDM Entertainment",
@@ -118985,7 +119245,7 @@
    "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
    "https://video01.kshost.com.br:4443/juan6318/juan6318/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TDtv",
@@ -119236,7 +119496,7 @@
   "urls": [
    "https://tele1-live.ercdn.net/tele1/tele1.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TELE 4 Ojocaliente",
@@ -119289,7 +119549,7 @@
    "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
    "https://lbgo.bozztv.com/ssh101/ssh101/tele6/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Tele7ABC HD",
@@ -119454,7 +119714,8 @@
    "http://190.61.47.54:8000/play/a00z/index.m3u8",
    "http://200.115.120.1:8000/play/ca246/index.m3u8",
    "http://38.134.250.110:8000/play/a012/index.m3u8",
-   "https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8"
+   "https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8",
+   "http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8"
   ],
   "online": true
  },
@@ -119587,7 +119848,7 @@
   "urls": [
    "https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TeleBrunca",
@@ -120056,7 +120317,6 @@
   "group": "General",
   "guide": "mi.tv",
   "urls": [
-   "http://45.173.231.22:8000/play/a053/index.m3u8",
    "http://181.224.255.210:8001/play/a0q5",
    "https://cdnbarinas.tvzamora.com/telefe/index.m3u8"
   ],
@@ -120207,7 +120467,7 @@
   "urls": [
    "https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Telegela 647",
@@ -120422,7 +120682,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/tls/tls/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Telelima",
@@ -120542,7 +120802,7 @@
    "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8",
    "https://mist01.homestream.fun/hls/tlmas904/0_1/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Telemas",
@@ -121395,7 +121655,7 @@
   "urls": [
    "https://play.once.net.ec/telerama/live.tv/538.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TeleRama",
@@ -121727,7 +121987,7 @@
   "urls": [
    "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Tele Tchad",
@@ -122494,7 +122754,7 @@
   "urls": [
    "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Tempe 11",
@@ -122958,7 +123218,7 @@
   "urls": [
    "https://streaming.thainguyentv.vn/hls/livestream.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Thai Parliament Television",
@@ -123039,7 +123299,7 @@
   "urls": [
    "https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Thanthi TV",
@@ -123434,6 +123694,19 @@
   "guide": "",
   "urls": [
    "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "The Filipino Channel Middle East",
+  "logo": "",
+  "country": "US",
+  "country_name": "United States",
+  "category": "",
+  "group": "Uncategorized",
+  "guide": "",
+  "urls": [
+   "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
   ],
   "online": true
  },
@@ -124906,7 +125179,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TM1 TV",
@@ -125066,7 +125339,7 @@
   "urls": [
    "https://v2.tustreaming.cl/tnetv/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "T News",
@@ -125644,19 +125917,6 @@
    "http://190.61.42.218:9000/play/a06i/index.m3u8"
   ],
   "online": true
- },
- {
-  "name": "Tooncast Brasil",
-  "logo": "",
-  "country": "BR",
-  "country_name": "Brazil",
-  "category": "Kids",
-  "group": "Kids",
-  "guide": "",
-  "urls": [
-   "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
-  ],
-  "online": false
  },
  {
   "name": "ToonGoggles",
@@ -126532,7 +126792,7 @@
   "urls": [
    "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TransMedia",
@@ -126572,7 +126832,7 @@
   "urls": [
    "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Travel Box Brazil",
@@ -126892,7 +127152,7 @@
   "urls": [
    "https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Trivision 36",
@@ -127063,7 +127323,7 @@
   "urls": [
    "https://tv-trt2.medya.trt.com.tr/master.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TRT 3",
@@ -127493,7 +127753,7 @@
    "http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8",
    "https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TSN TeleSondrio News",
@@ -128246,7 +128506,7 @@
    "https://adesa.tv/live/tv3_AdesaAdb.m3u8",
    "https://cdn.adesaplus.com/TV3/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV-3",
@@ -128512,7 +128772,7 @@
    "https://ott.tv5monde.com/Content/HLS/Live/channel(seasie)/variant.m3u8",
    "https://op-group1-swiftservehd-1.dens.tv/h/h121/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV5MONDE Chefs",
@@ -129082,7 +129342,7 @@
    "http://178.134.1.158:8081/TVXXI/index.m3u8",
    "https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV 25",
@@ -129711,7 +129971,7 @@
   "urls": [
    "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV Bahoriston",
@@ -129808,7 +130068,7 @@
   "urls": [
    "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Breizh",
@@ -130045,7 +130305,7 @@
    "https://tvce.gridpapaservers.com/TVCSEPT/ngrp:myStream_all/playlist.m3u8",
    "http://212.5.144.156:8080/tvc/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TVC",
@@ -130357,7 +130617,7 @@
   "urls": [
    "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV Centro HD",
@@ -130565,7 +130825,7 @@
   "urls": [
    "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Comunitaria",
@@ -130754,6 +131014,7 @@
    "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
    "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
    "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+   "https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8",
    "https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8"
   ],
   "online": true
@@ -130941,7 +131202,7 @@
   "urls": [
    "http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TVE Bahia",
@@ -131067,7 +131328,7 @@
   "urls": [
    "https://srt.tvdatta.com/tvenlinea/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV ERA",
@@ -131107,6 +131368,19 @@
    "http://45.226.205.96:48000/play/a0dn/index.m3u8",
    "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8",
    "https://cdnbarinas.tvzamora.com/tves/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "TV Escola",
+  "logo": "",
+  "country": "BR",
+  "country_name": "Brazil",
+  "category": "",
+  "group": "Uncategorized",
+  "guide": "mi.tv",
+  "urls": [
+   "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
   ],
   "online": true
  },
@@ -131664,7 +131938,7 @@
   "urls": [
    "https://server.asilivehd.com/live/tvipiale.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TVI Reality",
@@ -132285,7 +132559,7 @@
   "urls": [
    "https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Mana 2",
@@ -132298,7 +132572,7 @@
   "urls": [
    "https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Mana Argentina",
@@ -132324,7 +132598,7 @@
   "urls": [
    "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Mana English",
@@ -132337,7 +132611,7 @@
   "urls": [
    "https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Mana Espanhol",
@@ -132350,7 +132624,7 @@
   "urls": [
    "https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Mana Mocambique",
@@ -132376,7 +132650,7 @@
   "urls": [
    "https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV MAR",
@@ -132636,7 +132910,7 @@
   "urls": [
    "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV Migrante",
@@ -133058,7 +133332,7 @@
   "urls": [
    "https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV NOVA 12",
@@ -133532,7 +133806,7 @@
   "urls": [
    "http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Pantanal MS",
@@ -133974,7 +134248,7 @@
   "urls": [
    "https://nd106.republicaservers.com/hls/c8094/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV Publica Marcos Paz",
@@ -134160,7 +134434,8 @@
   "urls": [
    "http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8",
    "http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8",
-   "http://186.219.52.187/ratimbum/index.m3u8"
+   "http://186.219.52.187/ratimbum/index.m3u8",
+   "https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8"
   ],
   "online": true
  },
@@ -135796,7 +136071,7 @@
   "urls": [
    "https://app.tvufop.com.br/hls/tvufop.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "TV UG",
@@ -136070,7 +136345,7 @@
   "urls": [
    "https://stream1.aswifi.it/radioyes/live/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "TV Zagora",
@@ -136473,7 +136748,7 @@
   "urls": [
    "https://srs.u-channel.tv/live/uchannel-tv.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Uchu TV",
@@ -137074,7 +137349,7 @@
   "urls": [
    "https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Union TV",
@@ -137262,7 +137537,7 @@
   "urls": [
    "https://master.tucableip.com/univalletv/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Universal Cinema",
@@ -137598,6 +137873,32 @@
   "urls": [
    "https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8",
    "https://live.obslivestream.com/uraniotv/index.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "Urban Docs",
+  "logo": "",
+  "country": "BR",
+  "country_name": "Brazil",
+  "category": "Documentary",
+  "group": "Documentary",
+  "guide": "",
+  "urls": [
+   "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
+  ],
+  "online": true
+ },
+ {
+  "name": "Urban Kids",
+  "logo": "",
+  "country": "BR",
+  "country_name": "Brazil",
+  "category": "Kids",
+  "group": "Kids",
+  "guide": "",
+  "urls": [
+   "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
   ],
   "online": true
  },
@@ -137974,7 +138275,7 @@
   "urls": [
    "https://www.uvatvhd.com/hls.php?file=live.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "V6 News",
@@ -138114,7 +138415,7 @@
   "urls": [
    "https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vamos",
@@ -138802,7 +139103,7 @@
   "urls": [
    "https://movil.ejeserver.com/live/veotv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Vepaco TV",
@@ -139693,7 +139994,7 @@
   "urls": [
    "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "viju Explore",
@@ -139869,7 +140170,7 @@
    "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8",
    "https://dethich.pw/thvl1/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vinh Long TV 2",
@@ -139883,7 +140184,7 @@
    "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8",
    "https://dethich.pw/thvl2/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vinh Long TV 3",
@@ -139896,7 +140197,7 @@
   "urls": [
    "https://dethich.pw/thvl3/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vinh Long TV 4",
@@ -139909,7 +140210,7 @@
   "urls": [
    "https://dethich.pw/thvl4/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vinh Long TV 5",
@@ -140015,7 +140316,7 @@
   "urls": [
    "https://ss2.tvrdomi.com:1936/vision3000/vision3000/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Vision",
@@ -140172,7 +140473,7 @@
   "urls": [
    "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Vistaar News",
@@ -140423,7 +140724,7 @@
   "urls": [
    "http://178.134.1.158:8081/vkus/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vmeste-RF",
@@ -140634,9 +140935,10 @@
   "group": "Uncategorized",
   "guide": "mi.tv",
   "urls": [
-   "http://138.121.113.175:8000/play/a04r/index.m3u8"
+   "http://138.121.113.175:8000/play/a04r/index.m3u8",
+   "http://200.50.155.180:8010/play/a0h0l/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Vosges TV",
@@ -140971,7 +141273,7 @@
    "http://125hvt.ddns.net:21585/vtv2/playlist.m3u8",
    "https://dethich.pw/vtv2/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV3",
@@ -140985,7 +141287,7 @@
    "https://dethich.pw/vtv3/index.m3u8",
    "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV4",
@@ -141012,7 +141314,7 @@
   "urls": [
    "https://dethich.pw/vtv5/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV5 Tay Nam Bo",
@@ -141025,7 +141327,7 @@
   "urls": [
    "https://dethich.pw/vtv5tnb/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV5 Tay Nguyen",
@@ -141038,7 +141340,7 @@
   "urls": [
    "http://dethich.pw/vtv5tn/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV6",
@@ -141051,7 +141353,7 @@
   "urls": [
    "https://dethich.pw/vtv6/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV7",
@@ -141106,7 +141408,7 @@
   "urls": [
    "https://dethich.pw/vtv10/index.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "VTV",
@@ -141335,7 +141637,7 @@
   "urls": [
    "https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Waar TV",
@@ -141459,7 +141761,7 @@
   "urls": [
    "https://wapa.hostless.app/WAPA-TV-4-1.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "WAPA-TV 4.2",
@@ -141811,7 +142113,7 @@
   "urls": [
    "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Wazobia Max TV Nigeria",
@@ -142504,7 +142806,7 @@
   "urls": [
    "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Willax TV",
@@ -142579,7 +142881,7 @@
   "urls": [
    "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8"
   ],
-  "online": false
+  "online": true
  },
  {
   "name": "Window TV",
@@ -142714,7 +143016,7 @@
   "urls": [
    "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "WITN22",
@@ -143000,7 +143302,7 @@
   "urls": [
    "https://www.woxtv.net/senal/woxtv.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "WPLG 10.1",
@@ -143963,7 +144265,7 @@
   "urls": [
    "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Yle Teema & Fem",
@@ -144117,7 +144419,7 @@
   "urls": [
    "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "YourTime TV",
@@ -144324,7 +144626,7 @@
   "urls": [
    "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8"
   ],
-  "online": true
+  "online": false
  },
  {
   "name": "Yunnan Satellite TV",
