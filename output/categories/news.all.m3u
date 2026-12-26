@@ -16,6 +16,8 @@ https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatExclusiu3.es" group-title="News, Public",3Cat Exclusiu 3
 https://directes-tv-cat.3catdirectes.cat/live-origin/oca3-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatInfo.es" group-title="News, Public",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+#EXTINF:-1 tvg-id="3CatInfo.es" group-title="News, Public",3CatInfo
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatInfo.es" group-title="News, Public",3CatInfo
 https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
@@ -25,8 +27,6 @@ https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatInfo.es" group-title="News, Public",3CatInfo
 https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
-#EXTINF:-1 tvg-id="3CatInfo.es" group-title="News, Public",3CatInfo
-https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="4DmasNoticiasTV.py" group-title="News",4Dmas Noticias TV
 https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8
 #EXTINF:-1 tvg-id="4TVNews.in" group-title="News",4TV News
@@ -38,9 +38,9 @@ https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 #EXTINF:-1 tvg-id="6TVTelugu.in" group-title="News",6 TV Telugu
 https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="7Info.ci" group-title="News",7 Info
-https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
-#EXTINF:-1 tvg-id="7Info.ci" group-title="News",7 Info
 https://stream.7info.net/live/7info/index.m3u8
+#EXTINF:-1 tvg-id="7Info.ci" group-title="News",7 Info
+https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 #EXTINF:-1 tvg-id="7News.pk" group-title="News",7 News
 https://sscsott.com/7news/live/index.m3u8
 #EXTINF:-1 tvg-id="9PlusNews.in" group-title="News",9 Plus News
@@ -80,9 +80,9 @@ https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
 #EXTINF:-1 tvg-id="24NewsHD.pk" group-title="News",24 News HD
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 tvg-id="24TV.tr" group-title="News",24 TV
-https://tv.ensonhaber.com/tv24/tv24.m3u8
-#EXTINF:-1 tvg-id="24TV.tr" group-title="News",24 TV
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="24TV.tr" group-title="News",24 TV
+https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="24.sk" group-title="News",:24
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" group-title="Entertainment, News",30A Georgia Hollywood Review
@@ -110,9 +110,9 @@ https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="365News.pk" group-title="News",365 News
 https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
 #EXTINF:-1 tvg-id="A2CNN.al" group-title="News",A2 CNN
-https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="A2CNN.al" group-title="News",A2 CNN
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="A2CNN.al" group-title="News",A2 CNN
+https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="A24.ar" group-title="News",A24
 https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 #EXTINF:-1 tvg-id="A24.ar" group-title="News",A24
@@ -356,11 +356,11 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616
 #EXTINF:-1 tvg-id="AlaToo24.kg" group-title="News",Ala-Too 24
 https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" group-title="News",Al Ekhbariya
+https://m3u8-byte.alwaysdata.net/live/4.m3u8
+#EXTINF:-1 tvg-id="AlEkhbariya.sa" group-title="News",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" group-title="News",Al Ekhbariya
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
-#EXTINF:-1 tvg-id="AlEkhbariya.sa" group-title="News",Al Ekhbariya
-https://m3u8-byte.alwaysdata.net/live/4.m3u8
 #EXTINF:-1 tvg-id="AlephNews.ro" group-title="News",Aleph News
 https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlertTV.gr" group-title="News",Alert TV
@@ -818,7 +818,7 @@ https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 tvg-id="BigTV24x7.in" group-title="News",Big TV 24x7
 https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 #EXTINF:-1 tvg-id="BigTV24x7.in" group-title="News",Big TV 24x7
-https://ssai.aniview.com/api/v1/hls/stream.m3u8?&AVS_SSAIID=6a018358bef4d2cefe00ad63
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6a018358bef4d2cefe00ad63
 #EXTINF:-1 tvg-id="BigTV24x7.in" group-title="News",Big TV 24x7
 https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 #EXTINF:-1 tvg-id="BigTV24x7.in" group-title="News",Big TV 24x7
@@ -872,15 +872,15 @@ https://op-group1-swiftservehd-1.dens.tv/h/h129/S4/mnf.m3u8
 #EXTINF:-1 tvg-id="BTV.id" group-title="News",BTV
 https://op-group1-swiftservehd-1.dens.tv/h/h210/index.m3u8
 #EXTINF:-1 tvg-id="BTVNews.kh" group-title="News",BTV News
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BTVNews.kh" group-title="News",BTV News
 https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTVNews.kh" group-title="News",BTV News
 https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8
-#EXTINF:-1 tvg-id="BTVNews.kh" group-title="News",BTV News
-https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BuendiaTV.hn" group-title="News",Buendia TV
-https://servilive.com:3508/stream/play.m3u8
 #EXTINF:-1 tvg-id="BuendiaTV.hn" group-title="News",Buendia TV
 https://novacasthd.com/hls/buendiamundo/index.m3u8
+#EXTINF:-1 tvg-id="BuendiaTV.hn" group-title="News",Buendia TV
+https://servilive.com:3508/stream/play.m3u8
 #EXTINF:-1 tvg-id="BulgariaOnAir.bg" group-title="News",Bulgaria On Air
 http://213.91.179.28:8000/play/a05x
 #EXTINF:-1 tvg-id="BXInform.us" group-title="General, News",BX Inform
@@ -908,9 +908,9 @@ https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="CanalMetropolitanodeNoticias.br" group-title="News",Canal Metropolitano de Noticias
 https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalN.pe" group-title="News",Canal N
-http://190.108.91.206:9050/play/a0bd/index.m3u8
-#EXTINF:-1 tvg-id="CanalN.pe" group-title="News",Canal N
 http://38.250.174.39:8199/play/a03o/index.m3u8
+#EXTINF:-1 tvg-id="CanalN.pe" group-title="News",Canal N
+http://190.108.91.206:9050/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-id="CanalPyC.co" group-title="News",Canal PyC
 https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSurNoticias.es" group-title="News, Public",Canal Sur Noticias
@@ -1137,6 +1137,8 @@ https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2M
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsVancouver.ca" group-title="News",CityNews Vancouver
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="ClubTV.it" group-title="Sports, News",Club TV
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.al" group-title="News",CNA
 https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 tvg-id="CNA.al" group-title="News",CNA
@@ -1266,9 +1268,9 @@ https://d5.tv360.ca:3453/live/cd5live.m3u8
 #EXTINF:-1 tvg-id="D5ChannelPunjabi.in" group-title="News",D5 Channel Punjabi
 https://d5channel.akamaized.net/D5Channel/master.m3u8
 #EXTINF:-1 tvg-id="DabangaTV.sd" group-title="News, Education",Dabanga TV
-https://hls.dabangasudan.org/hls/stream.m3u8
-#EXTINF:-1 tvg-id="DabangaTV.sd" group-title="News, Education",Dabanga TV
 http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
+#EXTINF:-1 tvg-id="DabangaTV.sd" group-title="News, Education",Dabanga TV
+https://hls.dabangasudan.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DailyPostTV.in" group-title="News",Daily Post TV
 https://stream.ottlive.co.in/dailypost/index.m3u8
 #EXTINF:-1 tvg-id="DailyPostTV.in" group-title="News",Daily Post TV
@@ -1346,6 +1348,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=109
 #EXTINF:-1 tvg-id="DW.de" group-title="News",DW
 http://170.83.16.50/DW/index.m3u8
 #EXTINF:-1 tvg-id="DW.de" group-title="News",DW
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="DW.de" group-title="News",DW
 https://cdn-7.pishow.tv/live/431/master.m3u8
 #EXTINF:-1 tvg-id="DW.de" group-title="News",DW
 https://fta.ektv.in/live/116/116_0.m3u8
@@ -1353,8 +1357,6 @@ https://fta.ektv.in/live/116/116_0.m3u8
 https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
 #EXTINF:-1 tvg-id="DW.de" group-title="News",DW
 https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
-#EXTINF:-1 tvg-id="DW.de" group-title="News",DW
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="DW.de" group-title="News",DW
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 tvg-id="DW.de" group-title="News",DW
@@ -1530,11 +1532,11 @@ http://tmptv.sunduk.tv/CH31/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="News",Euronews Spanish
 https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="News",Euronews Spanish
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="News",Euronews Spanish
 https://iptv.bitred.cl/euronews/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="News",Euronews Spanish
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="News",Euronews Spanish
-https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" group-title="News",Euronews Spanish
 https://jmp2.uk/plu-619d59b7cbef25000728221c.m3u8
 #EXTINF:-1 tvg-id="Europe1TV.fr" group-title="News",Europe 1 TV
@@ -1542,13 +1544,13 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-
 #EXTINF:-1 tvg-id="EuroTV.gr" group-title="News",Euro TV
 https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="ExitosaTV.pe" group-title="News",Exitosa TV
+http://38.250.174.39:8199/play/a03p/index.m3u8
+#EXTINF:-1 tvg-id="ExitosaTV.pe" group-title="News",Exitosa TV
 http://190.93.224.42/EXITOSA/index.m3u8
 #EXTINF:-1 tvg-id="ExitosaTV.pe" group-title="News",Exitosa TV
 http://187.102.210.46/EXITOSA/index.m3u8
 #EXTINF:-1 tvg-id="ExitosaTV.pe" group-title="News",Exitosa TV
 https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.m3u8
-#EXTINF:-1 tvg-id="ExitosaTV.pe" group-title="News",Exitosa TV
-http://38.250.174.39:8199/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="ExpressenTV.se" group-title="News",Expressen TV
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtraLive.eg" group-title="News",Extra Live
@@ -1604,6 +1606,8 @@ https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
+https://france24.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
 https://freem3u.xyz/api/live/play.m3u8?vid=96
 #EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
@@ -1625,8 +1629,6 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_500.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_500.m3u8
-#EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
-https://france24.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
 https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24
@@ -1816,17 +1818,17 @@ https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-id="HamdardTV.ca" group-title="News",Hamdard TV
 https://tv.hamdardtv.com/hamdard/index.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" group-title="News",Harbin Comprehensive News Channel
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" group-title="News",Harbin Comprehensive News Channel
 http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" group-title="News",Harbin Comprehensive News Channel
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HarKhabar.in" group-title="News",Har Khabar
 https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="HC2TV.bj" group-title="News",HC2 TV
 https://stream.hc2tv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-id="HCH.hn" group-title="News",HCH
-https://streaming.onnethn.com/HCH/playlist.m3u8
-#EXTINF:-1 tvg-id="HCH.hn" group-title="News",HCH
 http://190.124.20.69/HCH/index.m3u8
+#EXTINF:-1 tvg-id="HCH.hn" group-title="News",HCH
+https://streaming.onnethn.com/HCH/playlist.m3u8
 #EXTINF:-1 tvg-id="HeadlinesTripura.in" group-title="News",Headlines Tripura
 https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
 #EXTINF:-1 tvg-id="HebiNewsChannel.cn" group-title="News",Hebi News Channel
@@ -1886,7 +1888,7 @@ https://d1msejlow1t3l4.cloudfront.net/fta/hornbilltv/playlist.m3u8
 #EXTINF:-1 tvg-id="HornbillTV.in" group-title="News",Hornbill TV
 https://cdn.pishow.tv/ott/live/1463/master.m3u8
 #EXTINF:-1 tvg-id="HOY78.hk" group-title="News",HOY 78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-id="HRT4.hr" group-title="News",HRT 4
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 #EXTINF:-1 tvg-id="HTV9.vn" group-title="News, General",HTV9
@@ -1926,9 +1928,9 @@ https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
 #EXTINF:-1 tvg-id="ICNDigital.hn" group-title="News",ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 #EXTINF:-1 tvg-id="ICONETV.bj" group-title="News",ICONE TV
-https://lecteur.iconetv.bj/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ICONETV.bj" group-title="News",ICONE TV
 https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
+#EXTINF:-1 tvg-id="ICONETV.bj" group-title="News",ICONE TV
+https://lecteur.iconetv.bj/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IN24News.in" group-title="News",IN 24 News
 https://stream.ottlive.co.in/in24news/index.m3u8
 #EXTINF:-1 tvg-id="Ind24.in" group-title="News",Ind 24
@@ -2176,9 +2178,9 @@ https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
 #EXTINF:-1 tvg-id="KTNNews.pk" group-title="News",KTN News
 https://cdn4.mjunoon.tv:8087/streamtest/151M/chunks.m3u8
 #EXTINF:-1 tvg-id="KTV2.kw" group-title="Culture, News",KTV 2
-https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTV2.kw" group-title="Culture, News",KTV 2
 http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
+#EXTINF:-1 tvg-id="KTV2.kw" group-title="Culture, News",KTV 2
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="KTV.kr" group-title="Legislative, News",KTV
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KTVNews.kw" group-title="News",KTV News
@@ -2444,7 +2446,7 @@ http://31.148.48.15/Mir_24/index.m3u8
 #EXTINF:-1 tvg-id="MiracleChannel.se" group-title="News",Miracle Channel
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="MirameTV.es" group-title="News",Mirame TV
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1
+https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696
 #EXTINF:-1 tvg-id="MirrorNow.in" group-title="News",Mirror Now
 https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
 #EXTINF:-1 tvg-id="MirrorNow.in" group-title="News",Mirror Now
@@ -2552,11 +2554,15 @@ https://cdn.pishow.tv/ott/live/315/master.m3u8
 #EXTINF:-1 tvg-id="NDTV.in" group-title="News",NDTV
 https://fta.ektv.in/live/107/107_0.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
+http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
+#EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
 https://mumbai-edge.smartplaytv.in/NDTVIndia/index.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTVIndia.m3u8
+#EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
+http://58.147.140.106:8000/play/a0fn/index.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
 https://cdn.pishow.tv/ott/live/299/master.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
@@ -2565,10 +2571,6 @@ https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8
 https://samitaorigin.tangotv.in/NDTVINDIA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-#EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
-http://58.147.140.106:8000/play/a0fn/index.m3u8
-#EXTINF:-1 tvg-id="NDTVIndia.in" group-title="News",NDTV India
-http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
 #EXTINF:-1 tvg-id="NDTVMadhyaPradeshChhattisgarh.in" group-title="News",NDTV Madhya Pradesh Chhattisgarh
 https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
 #EXTINF:-1 tvg-id="NDTVMadhyaPradeshChhattisgarh.in" group-title="News",NDTV Madhya Pradesh Chhattisgarh
@@ -3288,9 +3290,9 @@ https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:-1 tvg-id="RaiNews24.it" group-title="News",Rai News 24
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RaiNews24.it" group-title="News",Rai News 24
-https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
-#EXTINF:-1 tvg-id="RaiNews24.it" group-title="News",Rai News 24
 http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it" group-title="News",Rai News 24
+https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
 #EXTINF:-1 tvg-id="RajNewsKannada.in" group-title="News",Raj News Kannada
 https://cdn.pishow.tv/ott/live/1507/master.m3u8
 #EXTINF:-1 tvg-id="RajNewsKannada.in" group-title="News",Raj News Kannada
@@ -3410,13 +3412,13 @@ https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453
 #EXTINF:-1 tvg-id="RozeNews.pk" group-title="News",Roze News
 http://103.250.28.74:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="RPPTV.pe" group-title="News",RPP TV
+http://38.250.174.39:8199/play/a03y/index.m3u8
+#EXTINF:-1 tvg-id="RPPTV.pe" group-title="News",RPP TV
 http://190.93.224.42/RPP/index.m3u8
 #EXTINF:-1 tvg-id="RPPTV.pe" group-title="News",RPP TV
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/RPP/playlist.m3u8
 #EXTINF:-1 tvg-id="RPPTV.pe" group-title="News",RPP TV
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RPPTV.pe" group-title="News",RPP TV
-http://38.250.174.39:8199/play/a03y/index.m3u8
 #EXTINF:-1 tvg-id="RSelvaTV.pe" group-title="News",RSelvaTV
 https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="RSelvaTV.pe" group-title="News",RSelvaTV
@@ -3424,9 +3426,9 @@ https://live.obslivestream.com/selvatv/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru" group-title="News",RT
 http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru" group-title="News",RT
-https://wisewatchoott.wiseplayout.com/RT/master.m3u8
-#EXTINF:-1 tvg-id="RT.ru" group-title="News",RT
 http://186.33.57.100:8000/play/a2sl/index.m3u8
+#EXTINF:-1 tvg-id="RT.ru" group-title="News",RT
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 tvg-id="RT.ru" group-title="News",RT
 https://op-group1-swiftservehd-1.dens.tv/h/h226/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru" group-title="News",RT
@@ -3484,9 +3486,9 @@ http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
 #EXTINF:-1 tvg-id="RTSInfo.ch" group-title="News",RTS Info
 https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8
 #EXTINF:-1 tvg-id="RTU.ec" group-title="News",RTU
-https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
-#EXTINF:-1 tvg-id="RTU.ec" group-title="News",RTU
 http://186.33.57.100:8000/play/a22c/index.m3u8
+#EXTINF:-1 tvg-id="RTU.ec" group-title="News",RTU
+https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
 #EXTINF:-1 tvg-id="RudawTV.iq" group-title="News",Rudaw TV
 https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
 #EXTINF:-1 tvg-id="RudawTV.iq" group-title="News",Rudaw TV
@@ -3770,9 +3772,9 @@ rtmp://124.167.237.85:9935/live/xwzh2_sb
 #EXTINF:-1 tvg-id="SICNoticias.pt" group-title="News",SIC Noticias
 https://sicnot.live.impresa.pt/sicnot.m3u8
 #EXTINF:-1 tvg-id="SilverbirdNews24.ng" group-title="News",Silverbird News 24
-https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SilverbirdNews24.ng" group-title="News",Silverbird News 24
 https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
+#EXTINF:-1 tvg-id="SilverbirdNews24.ng" group-title="News",Silverbird News 24
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SindhTVNews.pk" group-title="News",Sindh TV News
 http://103.250.28.74:8000/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="SK1.ua" group-title="News",SK 1
@@ -4022,11 +4024,11 @@ https://fta.ektv.in/live/416/master.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" group-title="News",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TSi.hn" group-title="News",TSi
+https://streaming.onnethn.com/TSI/index.m3u8
+#EXTINF:-1 tvg-id="TSi.hn" group-title="News",TSi
 http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
 #EXTINF:-1 tvg-id="TSi.hn" group-title="News",TSi
 https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
-#EXTINF:-1 tvg-id="TSi.hn" group-title="News",TSi
-https://streaming.onnethn.com/TSI/index.m3u8
 #EXTINF:-1 tvg-id="TSNTeleSondrioNews.it" group-title="News",TSN TeleSondrio News
 https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
 #EXTINF:-1 tvg-id="TSNTeleSondrioNews.it" group-title="News",TSN TeleSondrio News
@@ -4298,9 +4300,9 @@ https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy" group-title="News",Welat TV
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WELT.de" group-title="News",WELT
-https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="WELT.de" group-title="News",WELT
 https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
+#EXTINF:-1 tvg-id="WELT.de" group-title="News",WELT
+https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="WFTSTV321.us" group-title="News",WFTS-TV 32.1
 https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WION.in" group-title="News",WION
